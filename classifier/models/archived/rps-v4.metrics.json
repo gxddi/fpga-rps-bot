@@ -1,0 +1,1622 @@
+{
+  "checkpoint_sha256": "d8b7ace72b97587f35f9cb08098998e92b267d3237e1fbf507c74d3e82de006d",
+  "selection": {
+    "candidate": "student-distill-qat",
+    "epoch": 49,
+    "activation_percentile": "original",
+    "temperature": 1.0,
+    "loss": 0.20139821571985067,
+    "accuracy": 0.9158878504672897,
+    "balanced_accuracy": 0.9161508083343506,
+    "confusion_matrix": [
+      [
+        158,
+        3,
+        9
+      ],
+      [
+        5,
+        158,
+        11
+      ],
+      [
+        10,
+        7,
+        174
+      ]
+    ]
+  },
+  "development_comparisons": [
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.28265949188132333,
+      "accuracy": 0.9009345794392524,
+      "balanced_accuracy": 0.9002234935760498,
+      "confusion_matrix": [
+        [
+          156,
+          0,
+          14
+        ],
+        [
+          4,
+          149,
+          21
+        ],
+        [
+          6,
+          8,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.995,
+      "temperature": 0.7,
+      "loss": 0.25485520643334963,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8963920474052429,
+      "confusion_matrix": [
+        [
+          156,
+          0,
+          14
+        ],
+        [
+          4,
+          147,
+          23
+        ],
+        [
+          6,
+          8,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.26943593312714764,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8960216641426086,
+      "confusion_matrix": [
+        [
+          144,
+          4,
+          22
+        ],
+        [
+          1,
+          160,
+          13
+        ],
+        [
+          5,
+          10,
+          176
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.999,
+      "temperature": 0.8,
+      "loss": 0.2584737378108979,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8961922526359558,
+      "confusion_matrix": [
+        [
+          144,
+          4,
+          22
+        ],
+        [
+          1,
+          161,
+          12
+        ],
+        [
+          5,
+          11,
+          175
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.2764720565316797,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8967938423156738,
+      "confusion_matrix": [
+        [
+          146,
+          3,
+          21
+        ],
+        [
+          0,
+          162,
+          12
+        ],
+        [
+          4,
+          15,
+          172
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.9995,
+      "temperature": 0.7,
+      "loss": 0.25985496869961877,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8948330879211426,
+      "confusion_matrix": [
+        [
+          145,
+          4,
+          21
+        ],
+        [
+          0,
+          162,
+          12
+        ],
+        [
+          4,
+          15,
+          172
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.26373612650881806,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8953543305397034,
+      "confusion_matrix": [
+        [
+          149,
+          2,
+          19
+        ],
+        [
+          2,
+          160,
+          12
+        ],
+        [
+          5,
+          16,
+          170
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": 0.9999,
+      "temperature": 0.7,
+      "loss": 0.2423742671318154,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8953543305397034,
+      "confusion_matrix": [
+        [
+          149,
+          2,
+          19
+        ],
+        [
+          2,
+          160,
+          12
+        ],
+        [
+          5,
+          16,
+          170
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.28361775196162,
+      "accuracy": 0.8878504672897196,
+      "balanced_accuracy": 0.8867684006690979,
+      "confusion_matrix": [
+        [
+          155,
+          0,
+          15
+        ],
+        [
+          4,
+          143,
+          27
+        ],
+        [
+          9,
+          5,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-aug",
+      "epoch": 162,
+      "activation_percentile": "original",
+      "temperature": 0.7,
+      "loss": 0.2635971554040056,
+      "accuracy": 0.8897196261682243,
+      "balanced_accuracy": 0.888684093952179,
+      "confusion_matrix": [
+        [
+          155,
+          0,
+          15
+        ],
+        [
+          3,
+          144,
+          27
+        ],
+        [
+          9,
+          5,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.28677295622167515,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8980619311332703,
+      "confusion_matrix": [
+        [
+          159,
+          3,
+          8
+        ],
+        [
+          6,
+          153,
+          15
+        ],
+        [
+          15,
+          8,
+          168
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.995,
+      "temperature": 0.8,
+      "loss": 0.2795293788979272,
+      "accuracy": 0.8934579439252337,
+      "balanced_accuracy": 0.8944008946418762,
+      "confusion_matrix": [
+        [
+          159,
+          3,
+          8
+        ],
+        [
+          7,
+          152,
+          15
+        ],
+        [
+          16,
+          8,
+          167
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.27975277804209414,
+      "accuracy": 0.908411214953271,
+      "balanced_accuracy": 0.9078667163848877,
+      "confusion_matrix": [
+        [
+          148,
+          3,
+          19
+        ],
+        [
+          1,
+          163,
+          10
+        ],
+        [
+          4,
+          12,
+          175
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.999,
+      "temperature": 0.8,
+      "loss": 0.2716961913687875,
+      "accuracy": 0.908411214953271,
+      "balanced_accuracy": 0.9078667163848877,
+      "confusion_matrix": [
+        [
+          148,
+          3,
+          19
+        ],
+        [
+          1,
+          163,
+          10
+        ],
+        [
+          4,
+          12,
+          175
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.2870865334881222,
+      "accuracy": 0.8990654205607477,
+      "balanced_accuracy": 0.8998776078224182,
+      "confusion_matrix": [
+        [
+          153,
+          5,
+          12
+        ],
+        [
+          4,
+          161,
+          9
+        ],
+        [
+          9,
+          15,
+          167
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.9995,
+      "temperature": 0.8,
+      "loss": 0.284339227388538,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8963872790336609,
+      "confusion_matrix": [
+        [
+          153,
+          5,
+          12
+        ],
+        [
+          4,
+          161,
+          9
+        ],
+        [
+          9,
+          17,
+          165
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.28922116555642224,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8939805030822754,
+      "confusion_matrix": [
+        [
+          145,
+          3,
+          22
+        ],
+        [
+          4,
+          157,
+          13
+        ],
+        [
+          3,
+          11,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": 0.9999,
+      "temperature": 0.9,
+      "loss": 0.2861703750673828,
+      "accuracy": 0.8934579439252337,
+      "balanced_accuracy": 0.8920648097991943,
+      "confusion_matrix": [
+        [
+          145,
+          3,
+          22
+        ],
+        [
+          4,
+          156,
+          14
+        ],
+        [
+          3,
+          11,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.2893828087834236,
+      "accuracy": 0.9009345794392524,
+      "balanced_accuracy": 0.8986595273017883,
+      "confusion_matrix": [
+        [
+          144,
+          1,
+          25
+        ],
+        [
+          1,
+          155,
+          18
+        ],
+        [
+          2,
+          6,
+          183
+        ]
+      ]
+    },
+    {
+      "candidate": "student-plain",
+      "epoch": 156,
+      "activation_percentile": "original",
+      "temperature": 0.8,
+      "loss": 0.2801586494074541,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8953847289085388,
+      "confusion_matrix": [
+        [
+          145,
+          1,
+          24
+        ],
+        [
+          1,
+          155,
+          18
+        ],
+        [
+          3,
+          8,
+          180
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.28272862829845186,
+      "accuracy": 0.8803738317757009,
+      "balanced_accuracy": 0.8786196112632751,
+      "confusion_matrix": [
+        [
+          148,
+          3,
+          19
+        ],
+        [
+          6,
+          145,
+          23
+        ],
+        [
+          8,
+          5,
+          178
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.995,
+      "temperature": 1.2,
+      "loss": 0.2780383129789625,
+      "accuracy": 0.8803738317757009,
+      "balanced_accuracy": 0.8784039616584778,
+      "confusion_matrix": [
+        [
+          147,
+          3,
+          20
+        ],
+        [
+          4,
+          145,
+          25
+        ],
+        [
+          7,
+          5,
+          179
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.24874634014226923,
+      "accuracy": 0.897196261682243,
+      "balanced_accuracy": 0.8995611667633057,
+      "confusion_matrix": [
+        [
+          162,
+          2,
+          6
+        ],
+        [
+          8,
+          158,
+          8
+        ],
+        [
+          19,
+          12,
+          160
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.999,
+      "temperature": 1.1,
+      "loss": 0.24003487459100034,
+      "accuracy": 0.9046728971962616,
+      "balanced_accuracy": 0.9065420031547546,
+      "confusion_matrix": [
+        [
+          162,
+          2,
+          6
+        ],
+        [
+          8,
+          158,
+          8
+        ],
+        [
+          17,
+          10,
+          164
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.2530672713238605,
+      "accuracy": 0.891588785046729,
+      "balanced_accuracy": 0.889692485332489,
+      "confusion_matrix": [
+        [
+          150,
+          1,
+          19
+        ],
+        [
+          4,
+          146,
+          24
+        ],
+        [
+          5,
+          5,
+          181
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.9995,
+      "temperature": 1.2,
+      "loss": 0.25188289682779036,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8933534026145935,
+      "confusion_matrix": [
+        [
+          150,
+          1,
+          19
+        ],
+        [
+          4,
+          147,
+          23
+        ],
+        [
+          4,
+          5,
+          182
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.27643985157713635,
+      "accuracy": 0.8934579439252337,
+      "balanced_accuracy": 0.8970937728881836,
+      "confusion_matrix": [
+        [
+          162,
+          5,
+          3
+        ],
+        [
+          5,
+          164,
+          5
+        ],
+        [
+          10,
+          29,
+          152
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": 0.9999,
+      "temperature": 1.2,
+      "loss": 0.26899824225179253,
+      "accuracy": 0.8934579439252337,
+      "balanced_accuracy": 0.8970937728881836,
+      "confusion_matrix": [
+        [
+          162,
+          5,
+          3
+        ],
+        [
+          5,
+          164,
+          5
+        ],
+        [
+          10,
+          29,
+          152
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.2237169605140662,
+      "accuracy": 0.914018691588785,
+      "balanced_accuracy": 0.913327693939209,
+      "confusion_matrix": [
+        [
+          153,
+          3,
+          14
+        ],
+        [
+          3,
+          158,
+          13
+        ],
+        [
+          5,
+          8,
+          178
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill",
+      "epoch": 239,
+      "activation_percentile": "original",
+      "temperature": 1.1,
+      "loss": 0.2234807220361784,
+      "accuracy": 0.914018691588785,
+      "balanced_accuracy": 0.9131121635437012,
+      "confusion_matrix": [
+        [
+          152,
+          4,
+          14
+        ],
+        [
+          3,
+          158,
+          13
+        ],
+        [
+          5,
+          7,
+          179
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.287595984576757,
+      "accuracy": 0.9046728971962616,
+      "balanced_accuracy": 0.903864860534668,
+      "confusion_matrix": [
+        [
+          148,
+          2,
+          20
+        ],
+        [
+          4,
+          160,
+          10
+        ],
+        [
+          2,
+          13,
+          176
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.995,
+      "temperature": 1.2,
+      "loss": 0.2813960799565105,
+      "accuracy": 0.8990654205607477,
+      "balanced_accuracy": 0.8986291885375977,
+      "confusion_matrix": [
+        [
+          148,
+          2,
+          20
+        ],
+        [
+          4,
+          160,
+          10
+        ],
+        [
+          2,
+          16,
+          173
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.2833325672795434,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.8956954479217529,
+      "confusion_matrix": [
+        [
+          149,
+          3,
+          18
+        ],
+        [
+          2,
+          162,
+          10
+        ],
+        [
+          0,
+          23,
+          168
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.999,
+      "temperature": 1.2,
+      "loss": 0.2777219890228994,
+      "accuracy": 0.8990654205607477,
+      "balanced_accuracy": 0.8996169567108154,
+      "confusion_matrix": [
+        [
+          151,
+          3,
+          16
+        ],
+        [
+          3,
+          162,
+          9
+        ],
+        [
+          0,
+          23,
+          168
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.2677942499293317,
+      "accuracy": 0.8990654205607477,
+      "balanced_accuracy": 0.8984136581420898,
+      "confusion_matrix": [
+        [
+          147,
+          4,
+          19
+        ],
+        [
+          2,
+          160,
+          12
+        ],
+        [
+          1,
+          16,
+          174
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.9995,
+      "temperature": 1.1,
+      "loss": 0.26341576213045537,
+      "accuracy": 0.8953271028037383,
+      "balanced_accuracy": 0.894923210144043,
+      "confusion_matrix": [
+        [
+          147,
+          4,
+          19
+        ],
+        [
+          2,
+          160,
+          12
+        ],
+        [
+          2,
+          17,
+          172
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.2399766677018026,
+      "accuracy": 0.902803738317757,
+      "balanced_accuracy": 0.9020490646362305,
+      "confusion_matrix": [
+        [
+          154,
+          2,
+          14
+        ],
+        [
+          5,
+          152,
+          17
+        ],
+        [
+          2,
+          12,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": 0.9999,
+      "temperature": 1.1,
+      "loss": 0.23723272343339855,
+      "accuracy": 0.9009345794392524,
+      "balanced_accuracy": 0.900303840637207,
+      "confusion_matrix": [
+        [
+          154,
+          2,
+          14
+        ],
+        [
+          6,
+          152,
+          16
+        ],
+        [
+          2,
+          13,
+          176
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.24964523549233492,
+      "accuracy": 0.9065420560747663,
+      "balanced_accuracy": 0.9059255123138428,
+      "confusion_matrix": [
+        [
+          155,
+          1,
+          14
+        ],
+        [
+          6,
+          153,
+          15
+        ],
+        [
+          2,
+          12,
+          177
+        ]
+      ]
+    },
+    {
+      "candidate": "student-context",
+      "epoch": 174,
+      "activation_percentile": "original",
+      "temperature": 1.2,
+      "loss": 0.24412319140241923,
+      "accuracy": 0.9046728971962616,
+      "balanced_accuracy": 0.9043508172035217,
+      "confusion_matrix": [
+        [
+          155,
+          1,
+          14
+        ],
+        [
+          6,
+          154,
+          14
+        ],
+        [
+          4,
+          12,
+          175
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.24971801160384655,
+      "accuracy": 0.9065420560747663,
+      "balanced_accuracy": 0.9067330360412598,
+      "confusion_matrix": [
+        [
+          154,
+          2,
+          14
+        ],
+        [
+          1,
+          159,
+          14
+        ],
+        [
+          6,
+          13,
+          172
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.995,
+      "temperature": 0.8,
+      "loss": 0.24231186685811681,
+      "accuracy": 0.908411214953271,
+      "balanced_accuracy": 0.9084782004356384,
+      "confusion_matrix": [
+        [
+          154,
+          3,
+          13
+        ],
+        [
+          1,
+          159,
+          14
+        ],
+        [
+          5,
+          13,
+          173
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.24333081359123768,
+      "accuracy": 0.9158878504672897,
+      "balanced_accuracy": 0.9163663983345032,
+      "confusion_matrix": [
+        [
+          159,
+          0,
+          11
+        ],
+        [
+          1,
+          158,
+          15
+        ],
+        [
+          9,
+          9,
+          173
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.999,
+      "temperature": 0.8,
+      "loss": 0.2380735296129916,
+      "accuracy": 0.914018691588785,
+      "balanced_accuracy": 0.914360523223877,
+      "confusion_matrix": [
+        [
+          157,
+          0,
+          13
+        ],
+        [
+          1,
+          159,
+          14
+        ],
+        [
+          9,
+          9,
+          173
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.26933708736521234,
+      "accuracy": 0.891588785046729,
+      "balanced_accuracy": 0.8921246528625488,
+      "confusion_matrix": [
+        [
+          151,
+          2,
+          17
+        ],
+        [
+          2,
+          159,
+          13
+        ],
+        [
+          9,
+          15,
+          167
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.9995,
+      "temperature": 0.9,
+      "loss": 0.26807872852861786,
+      "accuracy": 0.891588785046729,
+      "balanced_accuracy": 0.8921246528625488,
+      "confusion_matrix": [
+        [
+          151,
+          2,
+          17
+        ],
+        [
+          2,
+          159,
+          13
+        ],
+        [
+          9,
+          15,
+          167
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.23640725621526323,
+      "accuracy": 0.9214953271028037,
+      "balanced_accuracy": 0.9208650588989258,
+      "confusion_matrix": [
+        [
+          154,
+          2,
+          14
+        ],
+        [
+          1,
+          160,
+          13
+        ],
+        [
+          5,
+          7,
+          179
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": 0.9999,
+      "temperature": 0.8,
+      "loss": 0.23036417847919588,
+      "accuracy": 0.9214953271028037,
+      "balanced_accuracy": 0.9208650588989258,
+      "confusion_matrix": [
+        [
+          154,
+          2,
+          14
+        ],
+        [
+          1,
+          160,
+          13
+        ],
+        [
+          5,
+          7,
+          179
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.2274982891026977,
+      "accuracy": 0.9158878504672897,
+      "balanced_accuracy": 0.9160959720611572,
+      "confusion_matrix": [
+        [
+          153,
+          1,
+          16
+        ],
+        [
+          1,
+          164,
+          9
+        ],
+        [
+          5,
+          13,
+          173
+        ]
+      ]
+    },
+    {
+      "candidate": "student-qat",
+      "epoch": 69,
+      "activation_percentile": "original",
+      "temperature": 0.9,
+      "loss": 0.22454295051527084,
+      "accuracy": 0.914018691588785,
+      "balanced_accuracy": 0.9145212769508362,
+      "confusion_matrix": [
+        [
+          153,
+          2,
+          15
+        ],
+        [
+          1,
+          165,
+          8
+        ],
+        [
+          5,
+          15,
+          171
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.995,
+      "temperature": 1.0,
+      "loss": 0.8929817154751765,
+      "accuracy": 0.7121495327102804,
+      "balanced_accuracy": 0.7262845635414124,
+      "confusion_matrix": [
+        [
+          166,
+          4,
+          0
+        ],
+        [
+          23,
+          150,
+          1
+        ],
+        [
+          76,
+          50,
+          65
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.995,
+      "temperature": 1.6,
+      "loss": 0.7196000605125704,
+      "accuracy": 0.7102803738317757,
+      "balanced_accuracy": 0.7248803973197937,
+      "confusion_matrix": [
+        [
+          166,
+          4,
+          0
+        ],
+        [
+          21,
+          152,
+          1
+        ],
+        [
+          76,
+          53,
+          62
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.999,
+      "temperature": 1.0,
+      "loss": 0.29067947797912663,
+      "accuracy": 0.8841121495327103,
+      "balanced_accuracy": 0.8881619572639465,
+      "confusion_matrix": [
+        [
+          165,
+          3,
+          2
+        ],
+        [
+          9,
+          159,
+          6
+        ],
+        [
+          25,
+          17,
+          149
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.9995,
+      "temperature": 1.0,
+      "loss": 0.3346561761334522,
+      "accuracy": 0.8560747663551402,
+      "balanced_accuracy": 0.8623700737953186,
+      "confusion_matrix": [
+        [
+          166,
+          4,
+          0
+        ],
+        [
+          9,
+          160,
+          5
+        ],
+        [
+          29,
+          30,
+          132
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.9995,
+      "temperature": 1.1,
+      "loss": 0.34953446780508246,
+      "accuracy": 0.8542056074766355,
+      "balanced_accuracy": 0.8607954382896423,
+      "confusion_matrix": [
+        [
+          166,
+          4,
+          0
+        ],
+        [
+          9,
+          161,
+          4
+        ],
+        [
+          30,
+          31,
+          130
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": 0.9999,
+      "temperature": 1.0,
+      "loss": 0.2802351811665452,
+      "accuracy": 0.8878504672897196,
+      "balanced_accuracy": 0.890754759311676,
+      "confusion_matrix": [
+        [
+          164,
+          4,
+          2
+        ],
+        [
+          12,
+          155,
+          7
+        ],
+        [
+          19,
+          16,
+          156
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": "original",
+      "temperature": 1.0,
+      "loss": 0.20139821571985067,
+      "accuracy": 0.9158878504672897,
+      "balanced_accuracy": 0.9161508083343506,
+      "confusion_matrix": [
+        [
+          158,
+          3,
+          9
+        ],
+        [
+          5,
+          158,
+          11
+        ],
+        [
+          10,
+          7,
+          174
+        ]
+      ]
+    },
+    {
+      "candidate": "student-distill-qat",
+      "epoch": 49,
+      "activation_percentile": "original",
+      "temperature": 0.9,
+      "loss": 0.20314064529940676,
+      "accuracy": 0.9102803738317757,
+      "balanced_accuracy": 0.9114718437194824,
+      "confusion_matrix": [
+        [
+          159,
+          3,
+          8
+        ],
+        [
+          5,
+          160,
+          9
+        ],
+        [
+          14,
+          9,
+          168
+        ]
+      ]
+    }
+  ],
+  "benchmark": {
+    "dataset": "HaGRID 384p hand-box crops",
+    "test_participants": 265,
+    "classes": [
+      "rock",
+      "paper",
+      "scissors"
+    ],
+    "images": 487,
+    "float": {
+      "loss": 0.3371776342391968,
+      "accuracy": 0.8562628336755647,
+      "balanced_accuracy": 0.854097306728363,
+      "confusion_matrix": [
+        [
+          173,
+          3,
+          0
+        ],
+        [
+          16,
+          122,
+          5
+        ],
+        [
+          28,
+          18,
+          122
+        ]
+      ]
+    },
+    "quantized": {
+      "loss": 0.23687988398648488,
+      "accuracy": 0.9158110882956879,
+      "balanced_accuracy": 0.9132325649261475,
+      "confusion_matrix": [
+        [
+          163,
+          4,
+          9
+        ],
+        [
+          7,
+          124,
+          12
+        ],
+        [
+          7,
+          2,
+          159
+        ]
+      ]
+    }
+  },
+  "centered_frame_check": {
+    "input": "centered 64x64 whole-frame crop",
+    "split": "test",
+    "frames_with_the_entire_hand_inside": 454,
+    "metrics": {
+      "loss": 1.7327592465237158,
+      "accuracy": 0.381057268722467,
+      "balanced_accuracy": 0.36682751774787903,
+      "confusion_matrix": [
+        [
+          96,
+          16,
+          55
+        ],
+        [
+          67,
+          25,
+          41
+        ],
+        [
+          76,
+          26,
+          52
+        ]
+      ]
+    }
+  },
+  "checkpoint": "rps-v4.pt",
+  "plot_selected_epoch": 288
+}

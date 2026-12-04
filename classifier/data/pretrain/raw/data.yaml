@@ -1,0 +1,8 @@
+# Rock, paper, scissors: every usable photo of the Roboflow dataset, in LibreYOLO format.
+# Source: https://universe.roboflow.com/rock-paper-scissors-2/rock-paper-scissors-bwev7 (CC BY 4.0)
+train: images/train
+val: images/val
+names:
+  0: rock
+  1: paper
+  2: scissors

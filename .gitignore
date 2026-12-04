@@ -1,0 +1,47 @@
+# Editor and hardware description language tooling
+.hdl_checker/
+nvim.log
+.tabin
+
+# Local presentation assets
+*/presentation-assets/
+
+# Quartus and Questa build output
+/build/
+
+# Quartus compilation databases, output directories, and simulation netlists
+db/
+incremental_db/
+output_files/
+/rps/**/simulation/
+
+# Quartus project copies, workspace state, defaults, and backups
+*.qpf
+*.qsf
+*.qws
+*_assignment_defaults.qdf
+*.bak
+
+# Quartus project inputs used by scripts/build.sh
+!/rps/rps.qpf
+!/rps/rps.qsf
+
+# Quartus programming images generated outside the build directories
+*.sof
+*.pof
+*.jic
+*.rbf
+
+# ModelSim and Questa simulator libraries, logs, waveforms, and local settings
+work/
+transcript
+*.wlf
+modelsim.ini
+
+# Compiled camera capture executable
+/capture/camera_capture
+
+# Python virtual environment and bytecode caches
+/classifier/.venv/
+__pycache__/
+*.py[cod]
