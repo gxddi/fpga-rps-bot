@@ -5,6 +5,7 @@ nvim.log
 
 # Local presentation assets
 */presentation-assets/
+/docs/x-assets/
 
 # Quartus and Questa build output
 /build/
